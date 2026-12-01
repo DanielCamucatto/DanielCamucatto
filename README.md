@@ -1,33 +1,25 @@
-# WELCOME TO MY GITHUB :octocat:
-## Hi there (olá) :smiley:
-## I'am Daniel Camuçatto 
+### Hi, I'm Daniel Camuçatto 👋
 
-:computer:  Software Developer  :house_with_garden: Brasileiro :city_sunset: São Paulo/SP
+**Full Stack Engineer** focused on front-end architecture: design systems, microfrontends and applied AI.
+Based in São Bernardo do Campo, SP, Brazil · open to remote roles.
 
-## About me 
-hello I'm a full-stack developer with a focus on front-end, passionate about technology :iphone:, creativity :bulb: and innovation :collision:. I love my wife and children :family:, reading :books: and playing music :notes: in my spare time, one day I will put everything in one.
+- 💻 **7+ years** building web products with **React, Next.js, Angular, TypeScript and Node.js/NestJS**
+- 🧩 Built a **design system** reused across a platform, a landing page and a CRM, plus **microfrontends** with Webpack Module Federation
+- 📈 Architecture of an SMS platform that sends **15M+ messages per month** (PostgreSQL, microservices, RabbitMQ, Twilio, Stripe); led a migration that cut campaign run time from **7h to 4h**
+- 🤖 Applied AI since 2021: **MCP servers**, **RAG** and prompt engineering connecting dashboards to Claude, Gemini and GPT
+- 🛠️ CI/CD with **Terraform** and **Docker**, automated tests (**Jest, Cypress**), observability with **Datadog**
 
+### 🧰 Stack
 
-### Let's talk? find me here :arrow_down:
+**Front-end:** React · Next.js · Angular (RxJS, NgRx) · TypeScript · Storybook · Tailwind CSS · Redux · Module Federation
+**Back-end:** Node.js · NestJS · PostgreSQL · GraphQL · RabbitMQ · REST APIs
+**Infra & quality:** Docker · Terraform · Kubernetes · CI/CD · Datadog · Jest · Cypress
+**AI:** MCP · RAG · LLMs (Claude, Gemini, GPT)
 
-<a target="_blank" href="https://www.linkedin.com/in/danielcamucatto/" title = 'linkedin'>
-  <img align="left" alt="LinkdeIN" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a> 
-<a target="_blank" href="mailto:daniel.camucatto@gmail.com" title = 'gmail'>
-  <img align="center" alt="Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
-</a>
-<a target="_blank" href="https://twitter.com/danielcamucatto" title = 'twitter'>
-  <img align="left" alt="Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
+### ✍️ Writing
 
-<h2>languages I use</h2>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/vue/vue.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/php/php.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png"></code>
+I write about software engineering, front-end architecture and AI (in Portuguese) at **[danielcamucatto.dev.br/artigos](https://danielcamucatto.dev.br/artigos/)**.
+
+### 📫 Let's talk
+
+[LinkedIn](https://www.linkedin.com/in/danielcamucatto/) · [Portfolio](https://danielcamucatto.dev.br) · [Email](mailto:daniel.camucatto@gmail.com)
