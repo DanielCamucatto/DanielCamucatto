@@ -12,9 +12,18 @@ Based in São Bernardo do Campo, SP, Brazil · open to remote roles.
 ### 🧰 Stack
 
 **Front-end:** React · Next.js · Angular (RxJS, NgRx) · TypeScript · Storybook · Tailwind CSS · Redux · Module Federation
-**Back-end:** Node.js · NestJS · PostgreSQL · GraphQL · RabbitMQ · REST APIs
-**Infra & quality:** Docker · Terraform · Kubernetes · CI/CD · Datadog · Jest · Cypress
+**Back-end:** Node.js · NestJS · Python (FastAPI, Polars, DuckDB) · PHP (Laravel) · PostgreSQL · GraphQL · RabbitMQ · REST APIs
+**Infra & quality:** Docker · Kubernetes (Helm, KEDA) · Terraform · CI/CD · Datadog · Jest · Cypress
 **AI:** MCP · RAG · LLMs (Claude, Gemini, GPT)
+
+### 📌 Featured projects
+
+- **[dispatch-engine](https://github.com/DanielCamucatto/dispatch-engine)**: multi-channel message dispatch with a transactional outbox, RabbitMQ and idempotent workers; Helm chart with KEDA autoscaling, tested end to end on Kubernetes (TypeScript, NestJS)
+- **[caged-pipeline](https://github.com/DanielCamucatto/caged-pipeline)**: Brazil's formal employment microdata as typed Parquet, DuckDB marts and a FastAPI API, reconciled with the official numbers to the unit (Python)
+- **[booking-api](https://github.com/DanielCamucatto/booking-api)**: booking API where two people can never book the same slot, proven with 50 parallel requests; exclusion constraint, idempotent retries, expiring holds (PHP, Laravel)
+- **[mcp-dados-br](https://github.com/DanielCamucatto/mcp-dados-br)**: MCP server exposing Brazilian public data (Central Bank, BrasilAPI) to LLMs (TypeScript)
+- **[mfe-dashboard](https://github.com/DanielCamucatto/mfe-dashboard)**: microfrontends with Module Federation 2.0 and Rsbuild ([live demo](https://danielcamucatto.github.io/mfe-dashboard/))
+- **[design-system](https://github.com/DanielCamucatto/design-system)**: React component library documented in Storybook
 
 ### ✍️ Writing
 
